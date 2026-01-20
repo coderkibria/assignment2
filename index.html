@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechWave - Your Daily Dose of Tech Insights</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-[#1a0b2e] text-white font-sans">
+    
+    <!-- Navbar -->
+    <nav class="fixed top-0 w-full z-50 bg-[#1a0b2e]/95 backdrop-blur-sm">
+        <div class="container mx-auto px-4 lg:px-8 py-4">
+            <div class="flex items-center justify-between">
+                <!-- Logo -->
+                <div class="logo">
+                    <h1 class="text-2xl font-bold">Tech<span class="text-[#ff2d95]">Wave</span></h1>
+                </div>
+
+                <!-- Desktop Menu - Center -->
+                <div class="hidden lg:flex items-center space-x-8 nav-center">
+                    <a href="#about" class="nav-link">About</a>
+                    <a href="#episodes" class="nav-link">Episodes</a>
+                    <a href="#host" class="nav-link">Host</a>
+                </div>
+
+                <!-- Subscribe Button - Right -->
+                <div class="hidden lg:block">
+                    <button class="gradient-btn">Subscribe →</button>
+                </div>
+
+                <!-- Mobile Hamburger Menu -->
+                <div class="lg:hidden">
+                    <button id="hamburger" class="text-white focus:outline-none">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden lg:hidden mt-4 pb-4">
+                <a href="#about" class="block py-2 nav-link">About</a>
+                <a href="#episodes" class="block py-2 nav-link">Episodes</a>
+                <a href="#host" class="block py-2 nav-link">Host</a>
+                <button class="gradient-btn mt-4 w-full">Subscribe →</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Banner Section -->
+    <section class="banner-section relative min-h-screen flex items-center justify-center overflow-hidden">
+        <div class="banner-bg"></div>
+        <div class="waveform-left"></div>
+        <div class="waveform-right"></div>
+        
+        <div class="container mx-auto px-4 text-center relative z-10 pt-20">
+            <!-- Podcast Circle with NEW Badge -->
+            <div class="podcast-circle-wrapper">
+                <div class="podcast-circle">
+                    <div class="new-badge">NEW</div>
+                    <img src="images/microphone.png" alt="Microphone" class="microphone-icon">
+                </div>
+            </div>
+
+            <!-- Heading and Description -->
+            <h1 class="hero-heading mt-8 mb-4">TechWave</h1>
+            <p class="hero-description mb-8">Your daily dose of tech insights, productivity hacks, and personal growth</p>
+
+            <!-- CTA Buttons -->
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                <button class="cta-primary">🎧 Listen On Spotify</button>
+                <button class="cta-secondary">📧 Subscribe</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 lg:py-24">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12 lg:mb-16">
+                <h2 class="section-heading mb-4">About The Podcast</h2>
+                <p class="section-description max-w-3xl mx-auto">
+                    TechWave is your go-to podcast for staying ahead in the fast-paced world of technology. 
+                    We break down complex topics into digestible insights, explore productivity strategies that actually work, 
+                    and share stories of personal growth from industry leaders.
+                </p>
+                <p class="section-description max-w-3xl mx-auto mt-4">
+                    Join thousands of young professionals and tech enthusiasts who start their day with TechWave.
+                </p>
+            </div>
+
+            <!-- Statistics -->
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+                <div class="stat-card">
+                    <h3 class="stat-number">150K+</h3>
+                    <p class="stat-label">MONTHLY LISTENERS</p>
+                </div>
+                <div class="stat-card">
+                    <h3 class="stat-number">200+</h3>
+                    <p class="stat-label">EPISODES PUBLISHED</p>
+                </div>
+                <div class="stat-card">
+                    <h3 class="stat-number">4.9★</h3>
+                    <p class="stat-label">AVERAGE RATING</p>
+                </div>
+                <div class="stat-card">
+                    <h3 class="stat-number">50+</h3>
+                    <p class="stat-label">INDUSTRY EXPERTS</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Section -->
+    <section class="py-16 lg:py-24 bg-[#150a24]">
+        <div class="container mx-auto px-4">
+            <h2 class="section-heading text-center mb-12 lg:mb-16">Why Choose TechWave</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Feature Card 1 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="images/headphone.png" alt="Premium Audio" class="w-12 h-12">
+                    </div>
+                    <h3 class="feature-title">Premium Audio Quality</h3>
+                    <p class="feature-description">
+                        Experience crystal-clear sound with professional-grade recording equipment and expert audio engineering. 
+                        Every episode is mastered to ensure optimal listening on any device and platform.
+                    </p>
+                </div>
+
+                <!-- Feature Card 2 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="images/device.png" alt="Mobile Friendly" class="w-12 h-12">
+                    </div>
+                    <h3 class="feature-title">Mobile Friendly</h3>
+                    <p class="feature-description">
+                        Listen to the go with seamless mobile experience and offline downloads.
+                    </p>
+                </div>
+
+                <!-- Feature Card 3 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="images/clock.png" alt="Global Community" class="w-12 h-12">
+                    </div>
+                    <h3 class="feature-title">Global Community</h3>
+                    <p class="feature-description">
+                        Connect with tech enthusiasts from over 120 countries worldwide.
+                    </p>
+                </div>
+
+                <!-- Feature Card 4 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="images/microphone.png" alt="Exclusive Interviews" class="w-12 h-12">
+                    </div>
+                    <h3 class="feature-title">Exclusive Interviews</h3>
+                    <p class="feature-description">
+                        Get unprecedented access to industry titans, startup founders, and tech visionaries. Our host 
+                        secures exclusive conversations you won't find anywhere else, diving deep into their 
+                        journeys, failures, and success strategies.
+                    </p>
+                </div>
+
+                <!-- Feature Card 5 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="images/resource.png" alt="Rich Resources" class="w-12 h-12">
+                    </div>
+                    <h3 class="feature-title">Rich Resources</h3>
+                    <p class="feature-description">
+                        Access show notes, transcripts, and additional learning materials for every episode.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Episodes Section -->
+    <section id="episodes" class="py-16 lg:py-24">
+        <div class="container mx-auto px-4">
+            <h2 class="section-heading text-center mb-12 lg:mb-16">Featured Episodes</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Episode Card 1 -->
+                <div class="episode-card">
+                    <div class="episode-thumbnail">
+                        <img src="images/podcast1.png" alt="The Future of AI in Everyday Life" class="w-full h-full object-cover rounded-lg">
+                        <div class="play-button">
+                            <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M6.3 2.841A1.5 1.5 0 004 4.11V15.89a1.5 1.5 0 002.3 1.269l9.344-5.89a1.5 1.5 0 000-2.538L6.3 2.84z"></path>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="episode-title">The Future of AI in Everyday Life</h3>
+                    <p class="episode-description">
+                        Exploring how artificial intelligence is transforming our daily routines and what to 
+                        expect in the coming years.
+                    </p>
+                    <div class="episode-duration">
+                        <span class="duration-dot"></span>
+                        <span>42 min</span>
+                    </div>
+                </div>
+
+                <!-- Episode Card 2 -->
+                <div class="episode-card">
+                    <div class="episode-thumbnail">
+                        <img src="images/podcast2.jpg" alt="Building Better Habits for Remote Work" class="w-full h-full object-cover rounded-lg">
+                        <div class="play-button">
+                            <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M6.3 2.841A1.5 1.5 0 004 4.11V15.89a1.5 1.5 0 002.3 1.269l9.344-5.89a1.5 1.5 0 000-2.538L6.3 2.84z"></path>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="episode-title">Building Better Habits for Remote Work</h3>
+                    <p class="episode-description">
+                        Practical strategies for staying productive and maintaining work-life balance in a 
+                        distributed environment.
+                    </p>
+                    <div class="episode-duration">
+                        <span class="duration-dot"></span>
+                        <span>35 min</span>
+                    </div>
+                </div>
+
+                <!-- Episode Card 3 -->
+                <div class="episode-card">
+                    <div class="episode-thumbnail">
+                        <img src="images/podcast3.jpg" alt="Career Growth in Tech: A Roadmap" class="w-full h-full object-cover rounded-lg">
+                        <div class="play-button">
+                            <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M6.3 2.841A1.5 1.5 0 004 4.11V15.89a1.5 1.5 0 002.3 1.269l9.344-5.89a1.5 1.5 0 000-2.538L6.3 2.84z"></path>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="episode-title">Career Growth in Tech: A Roadmap</h3>
+                    <p class="episode-description">
+                        Expert advice on navigating your tech career from junior developer to senior 
+                        leadership positions.
+                    </p>
+                    <div class="episode-duration">
+                        <span class="duration-dot"></span>
+                        <span>51 min</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Host Section -->
+    <section id="host" class="py-16 lg:py-24 bg-[#150a24]">
+        <div class="container mx-auto px-4">
+            <h2 class="section-heading text-center mb-12 lg:mb-16">Meet The Host</h2>
+
+            <div class="flex flex-col lg:flex-row items-center gap-8 lg:gap-12 max-w-5xl mx-auto">
+                <!-- Host Image -->
+                <div class="host-image-wrapper">
+                    <img src="images/host.png" alt="Alex Kumar" class="host-image">
+                </div>
+
+                <!-- Host Info -->
+                <div class="flex-1 text-center lg:text-left">
+                    <h3 class="host-name">Alex Kumar</h3>
+                    <p class="host-bio">
+                        Tech entrepreneur, podcaster, and lifelong learner. Alex has been in the tech industry for over 10 years, 
+                        working with startups and Fortune 500 companies. Through TechWave, Alex shares insights from industry leaders and 
+                        practical advice for anyone looking to tech.
+                    </p>
+
+                    <!-- Social Media Icons -->
+                    <div class="flex gap-4 mt-6 justify-center lg:justify-start">
+                        <a href="#" class="social-icon">
+                            <img src="images/linkedin.png" alt="LinkedIn" class="w-5 h-5">
+                        </a>
+                        <a href="#" class="social-icon">
+                            <img src="images/x.png" alt="X" class="w-5 h-5">
+                        </a>
+                        <a href="#" class="social-icon">
+                            <img src="images/youtube.png" alt="YouTube" class="w-5 h-5">
+                        </a>
+                        <a href="#" class="social-icon">
+                            <img src="images/instagram.png" alt="Instagram" class="w-5 h-5">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="py-12 border-t border-purple-900/30">
+        <div class="container mx-auto px-4">
+            <div class="text-center">
+                <!-- Brand -->
+                <h2 class="footer-brand mb-6">Tech<span class="text-[#ff2d95]">Wave</span></h2>
+
+                <!-- Platform Links -->
+                <div class="flex flex-wrap justify-center gap-6 mb-6">
+                    <a href="#" class="footer-link">
+                        <img src="images/spotify.png" alt="Spotify" class="w-4 h-4 inline mr-2">
+                        Spotify
+                    </a>
+                    <a href="#" class="footer-link">
+                        <img src="images/apple_podcast.png" alt="Apple Podcasts" class="w-4 h-4 inline mr-2">
+                        Apple Podcasts
+                    </a>
+                    <a href="#" class="footer-link">
+                        <img src="images/youtube_podcast.png" alt="YouTube" class="w-4 h-4 inline mr-2">
+                        YouTube
+                    </a>
+                    <a href="#" class="footer-link">
+                        <img src="images/twitter.png" alt="Twitter" class="w-4 h-4 inline mr-2">
+                        Twitter
+                    </a>
+                </div>
+
+                <!-- Copyright -->
+                <p class="copyright">© 2026 TechWave Podcast. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const hamburger = document.getElementById('hamburger');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        hamburger.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when clicking on a link
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
