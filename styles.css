@@ -1,4 +1,4 @@
-/* Reset and Base Styles */
+/* Base Styles */
 * {
     margin: 0;
     padding: 0;
@@ -83,7 +83,6 @@ body {
     transform: translateY(-50%);
     width: 300px;
     height: 100px;
-    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 100"><path d="M0,50 Q10,30 20,50 T40,50 T60,50 T80,50 T100,50 T120,50 T140,50 T160,50 T180,50 T200,50 T220,50 T240,50 T260,50 T280,50 L300,50" stroke="%23ff2d95" stroke-width="2" fill="none" opacity="0.3"/><path d="M0,50 Q10,40 20,50 T40,50 T60,50 T80,50 T100,50 T120,50 T140,50 T160,50 T180,50 T200,50 T220,50 T240,50 T260,50 T280,50 L300,50" stroke="%23ff6b9d" stroke-width="2" fill="none" opacity="0.5"/></svg>');
     background-size: contain;
     background-repeat: no-repeat;
     z-index: 2;
@@ -513,22 +512,4 @@ body {
 /* Smooth Scrolling */
 html {
     scroll-behavior: smooth;
-}
-
-/* Custom Scrollbar */
-::-webkit-scrollbar {
-    width: 10px;
-}
-
-::-webkit-scrollbar-track {
-    background: #1a0b2e;
-}
-
-::-webkit-scrollbar-thumb {
-    background: linear-gradient(180deg, #ff2d95, #ff6b9d);
-    border-radius: 5px;
-}
-
-::-webkit-scrollbar-thumb:hover {
-    background: linear-gradient(180deg, #ff6b9d, #ff2d95);
 }
